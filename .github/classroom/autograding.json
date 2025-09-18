@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "All Tests",
+      "setup": "",
+      "run": "node tests.js",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 100
+    }
+  ]
+}

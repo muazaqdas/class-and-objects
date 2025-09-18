@@ -1,33 +1,44 @@
-// Your implementation should pass these tests:
-const manager = new StudentManager();
+// Task 2: Data Processing Functions (25 points)
+// Implement these functions using appropriate array methods
 
-// Add students
-manager.addStudent("John Doe", 85, ["Math", "Physics"]);
-manager.addStudent("Jane Smith", 92, ["Chemistry", "Biology"]);
-
-// Should return student object
-console.log(manager.getStudent("John Doe"));
-
-// Should return array of all students
-console.log(manager.getAllStudents());
-
-
-// Filter students by minimum grade
 function filterByGrade(students, minGrade) {
-    // Use filter() method
+    // Filter students with grade >= minGrade
+    // Use the filter() method
+    // TODO: Implement this function
 }
 
-// Calculate average grade of all students
 function calculateAverageGrade(students) {
-    // Use reduce() method
+    // Calculate average grade of all students
+    // Use the reduce() method
+    // TODO: Implement this function
 }
 
-// Get all unique subjects
 function getAllSubjects(students) {
+    // Get array of all unique subjects from all students
     // Use map() and spread operator
+    // TODO: Implement this function
 }
 
-// Group students by grade range
 function groupByGradeRange(students) {
-    // Use reduce() to create grade ranges
+    // Group students by grade ranges: A (90+), B (80-89), C (70-79), etc.
+    // Return object with grade ranges as keys
+    // Use reduce() method
+    // TODO: Implement this function
+}
+
+function sortStudentsByGrade(students, ascending = true) {
+    // Sort students by grade (ascending or descending)
+    // Use sort() method
+    // TODO: Implement this function
+}
+
+// Export for testing (Node.js)
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = {
+        filterByGrade,
+        calculateAverageGrade,
+        getAllSubjects,
+        groupByGradeRange,
+        sortStudentsByGrade
+    };
 }
